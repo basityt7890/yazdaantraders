@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yazdaan Traders | Scrap Company</title>
+  <style>
+    /* Import clean Google font */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #eee;
+    }
+
+    header {
+      background: #1a1a1a;
+      padding: 20px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header img {
+      height: 60px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #eee;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f9b233;
+    }
+
+    .hero {
+      background: url('https://www.transparenttextures.com/patterns/brushed-alum.png'), #1b1b1b;
+      padding: 120px 50px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #f9b233;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .section {
+      padding: 80px 50px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #f9b233;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #1f1f1f;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #aaa;
+    }
+
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 30px;
+      color: #aaa;
+    }
+
+    footer a {
+      color: #f9b233;
+      text-decoration: none;
+    }
+
+    /* Button style */
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #f9b233;
+      color: #111;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #e09a20;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="your-logo.png" alt="Yazdaan Traders Logo"> <!-- Replace with your uploaded logo path -->
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Yazdaan Traders</h1>
+    <p>Your trusted partner in scrap recycling and trading. We believe in renewal, sustainability, and industrial strength.</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <h2>About Us</h2>
+    <p>At Yazdaan Traders, we specialize in scrap recycling and sustainable trading solutions. With years of experience in the industry, we aim to reduce waste and promote eco-friendly business practices.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Scrap Collection</h3>
+        <p>We collect and process all types of industrial and commercial scrap responsibly.</p>
+      </div>
+      <div class="card">
+        <h3>Recycling Solutions</h3>
+        <p>Offering modern recycling methods to turn waste into reusable resources.</p>
+      </div>
+      <div class="card">
+        <h3>Trading & Supply</h3>
+        <p>Reliable supply of recycled metals and materials for industries worldwide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have scrap materials to sell or need our services? Reach out today.</p>
+    <p>Email: <a href="mailto:info@yazdaantraders.com">info@yazdaantraders.com</a></p>
+    <p>Phone: +92-300-1234567</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Yazdaan Traders | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
